@@ -13,4 +13,4 @@ It's simple, you just need to create a new "World" class. Look:
 `new World()` Yes. That's it.<br>
 _If this doesn't work for you, check if you have imported webWC.js, if you don't know how to do this, [click here and go to Installation](https://github.com/matjsilva/worldcreator)_
 
-If you wanna know more about webWC.js classes, then go to [Get Started]().
+If you wanna know more about webWC.js classes, then go to [Get Started](https://github.com/matjsilva/worldcreator/wiki/Get-Started).
