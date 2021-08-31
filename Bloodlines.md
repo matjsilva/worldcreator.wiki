@@ -1,0 +1,28 @@
+# Introduction
+
+Bloodlines contains the family tree of a character, the generations it took to be where it is.
+
+# Bloodline class
+
+The Bloodline class is the most complex class of the API, it has information about past generations from the world, it holds data about dead characters and living characters.
+
+| Field                                  | Type    | Description                                                   |
+|----------------------------------------|---------|---------------------------------------------------------------|
+| tree                                   | object  | Contains the family tree information                          |
+| tree.name                              | string  | The family tree name.                                         |
+| tree.size                              | integer | The family tree size.                                         |
+| tree.Generation                        | object  | Contains data about certain generation from this family tree. |
+| tree.Generation.Array                  | array   | Contains data about the couple from this generation           |
+| tree.Generation.Array.Object           | object  | Contains data about the character from the couple.            |
+| tree.Generation.Array.Object.name      | string  | Character's name.                                             |
+| tree.Generation.Array.Object.relatives | object  | Contains data about the couple that generated this character. |
+
+You can search the field value by typing this at your console:
+
+`bloodlines[bloodline-name].field`
+`bloodlines[bloodline-name].tree.field`
+`bloodlines[bloodline-name].tree["Generation n"][i].field`
+
+# See more
+
+[Go back to the Content Table](https://github.com/matjsilva/worldcreator/wiki)
