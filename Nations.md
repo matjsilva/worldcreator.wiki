@@ -4,7 +4,7 @@ Nations have some interesting fields that you can play with, also, nations are t
 
 # Nation class
 
-This is where the people starts to exist. Check it out.
+This is where people starts to exist. Check it out.
 
 | Field         | Type    | Description                                                                             |
 |---------------|---------|-----------------------------------------------------------------------------------------|
