@@ -2,7 +2,7 @@
 
 Nations have some interesting fields that you can play with, also, nations are the place where the lore starts, it can have unique religions, rulers, races and more.
 
-# World class
+# Nation class
 
 This is where the people starts to exist. Check it out.
 
