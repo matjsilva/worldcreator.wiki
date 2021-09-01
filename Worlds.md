@@ -12,6 +12,10 @@ The World class is extremely important to WC, since it creates the entire data y
 | continents | array   | An array containing the continents identifier, so you can search them here. |
 | size       | integer | Size of the World in kilometers.                                            |
 
+Now the World Class has a new method:
+
+`passTime(years)` => See more about this new feature in [Time](https://github.com/matjsilva/worldcreator/wiki/Time)
+
 You can search the field value by typing this at your console:
 
 `worlds[world-name].field`
