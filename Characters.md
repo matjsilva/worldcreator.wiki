@@ -13,6 +13,8 @@ The Character class is one of the most complex (and the Bloodline class) of the 
 | state        | string  | Determines if the character is alive or dead.                                            |
 | age          | integer | Character's age.                                                                         |
 | race         | string  | Character's race.                                                                        |
+| isMarried    | boolean | Detemines if the character is married or not.                                            |
+| childs       | array   | Character's childs.                                                                      |
 | bloodline    | string  | Character's bloodline identifier, can be used to see this character's family tree.       |
 | title        | string  | Character's importance to the world.                                                     |
 | nation       | string  | Character's home nation.                                                                 |
