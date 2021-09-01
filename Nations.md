@@ -18,6 +18,10 @@ This is where people starts to exist. Check it out.
 | ruler         | string  | Ruler's name, it can be a King or a Queen.                                              |
 | militaryForce | string  | Military Force that fights for this nation.                                             |
 
+Now, the Nation class has a new method:
+
+`fall(time)` => Turns this nation into a "Fallen Nation" and logging it into the WorldLogs, marking a historical moment in world's history.
+
 You can search the field value by typing this at your console:
 
 `nations[nation-name].field`
