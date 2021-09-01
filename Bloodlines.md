@@ -4,7 +4,7 @@ Bloodlines contains the family tree of a character, the generations it took to b
 
 # Bloodline class
 
-The Bloodline class is the most complex class of the API, it has information about past generations from the world, it holds data about dead characters and living characters.
+The Bloodline class is the library's most complex class, it has information about past generations from the world, it holds data about dead characters and living characters.
 
 | Field                                  | Type    | Description                                                   |
 |----------------------------------------|---------|---------------------------------------------------------------|
