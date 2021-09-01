@@ -19,8 +19,8 @@ The Bloodline class is the most complex class of the API, it has information abo
 
 You can search the field value by typing this at your console:
 
-`bloodlines[bloodline-name].field`
-`bloodlines[bloodline-name].tree.field`
+`bloodlines[bloodline-name].field`<br>
+`bloodlines[bloodline-name].tree.field`<br>
 `bloodlines[bloodline-name].tree["Generation n"][i].field`
 
 # See more
