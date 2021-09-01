@@ -4,7 +4,7 @@ Characters are the essence of the world, they shape the history and the nations 
 
 # Character class
 
-The Character class is one of the most complex (and the Bloodline class) of the API, you can use it any want you want, be creative!
+The Character class is one of the most complex (and the Bloodline class) of the library, you can use it any want you want, be creative!
 
 | Field        | Type    | Description                                                                              |
 |--------------|---------|------------------------------------------------------------------------------------------|
