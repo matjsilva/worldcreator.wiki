@@ -2,7 +2,7 @@
 
 Religions are part of the world's lore, it creates a different vision of the world for each culture. It can be Monotheist and Polytheist.
 
-# World class
+# Religion class
 
 This class defines a piece of a culture, it's important for the world development.
 
