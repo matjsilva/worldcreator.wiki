@@ -19,6 +19,11 @@ You can search the field value by typing this at your console:
 `bloodlines[bloodline-name].tree[couple-n]`<br>
 `bloodlines[bloodline-name].tree[couple-n][char-id]`
 
+Also, now the Bloodline class has 2 new methods:
+
+`marriage(who, withWho)` => Can marry two characters, allowing the birth of a child<br>
+`child(who, fromWho)` => Can generate a character linking bloodlines, culture and religion from another character. 
+
 # Bloodline class (V1.0)
 
 The Bloodline class is the library's most complex class, it has information about past generations from the world, it holds data about dead characters and living characters.
