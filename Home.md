@@ -3,6 +3,7 @@ Before you start using world data, you need to understand how world data works, 
 # Table of Contents
 * [Introduction](https://github.com/matjsilva/worldcreator/wiki/Introduction)
 * [Get Started](https://github.com/matjsilva/worldcreator/wiki/Get-Started)
+* [Time](https://github.com/matjsilva/worldcreator/wiki/Time)
 * [Worlds](https://github.com/matjsilva/worldcreator/wiki/Worlds)
 * [Continents](https://github.com/matjsilva/worldcreator/wiki/Continents)
 * [Nations](https://github.com/matjsilva/worldcreator/wiki/Nations)
