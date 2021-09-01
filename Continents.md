@@ -12,6 +12,11 @@ It's basically a nation container.
 | size    | integer | Size in kilometers                      |
 | nations | array   | A list of nations set in this continent |
 
+New the Continent class has 2 new methods:
+
+`riseNation()` => Creates a new Nation from the [Nation Class](https://github.com/matjsilva/worldcreator/wiki/Nations).<br>
+`fallNation(time)` => Not really important, since you can use `nations[nation-name].fall()`, which is better and faster.
+
 You can search the field value by typing this at your console:
 
 `continents[continent-name].field`
