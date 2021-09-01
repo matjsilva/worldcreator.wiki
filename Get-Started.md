@@ -33,4 +33,4 @@ Now that you've learned how to get basic information about your world, try to do
 
 # Next Steps
 
-[Understandind the World class]()
+[Understandind the World class](https://github.com/matjsilva/worldcreator/wiki/Worlds)
