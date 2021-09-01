@@ -2,7 +2,7 @@
 
 Military Forces shapes the world's political relations, the wars and the alliances, it also has a warchief, an important figure to the world's history.
 
-# militaryForce class
+# MilitaryForce class
 
 This class is pretty simple, it doesn't have a direct impact right now, but it'll have soon.
 
@@ -16,7 +16,7 @@ This class is pretty simple, it doesn't have a direct impact right now, but it'l
 
 You can search the field value by typing this at your console:
 
-`militaryForces[militaryForce-name].field`
+`militaryForces[MilitaryForce-name].field`
 
 # See more
 
