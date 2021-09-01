@@ -21,7 +21,7 @@ You can search the field value by typing this at your console:
 
 `bloodlines[bloodline-name].field`<br>
 `bloodlines[bloodline-name].tree.field`<br>
-`bloodlines[bloodline-name].tree["Generation n"][i].field`
+`bloodlines[bloodline-name].tree["Generation n"][couple-n][character-n].field`
 
 # See more
 
